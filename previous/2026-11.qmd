@@ -17,4 +17,4 @@ X-ray imaging is an enormous topic but Kevin has had the privilege to be exposed
 
 # Lynn's Review
 
-Coming soon...
+{{< include /reviews/_2026-11.qmd >}}

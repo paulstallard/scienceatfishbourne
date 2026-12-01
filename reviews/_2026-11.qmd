@@ -1,0 +1,90 @@
+Kevin, a member of Science at Fishbourne, has, each year, demonstrated
+his knowledge and passion for continued research and improvement in
+technological areas which bring benefit to humankind. His MBE awarded
+for services to radiotherapy is evidence of his dedication.
+
+Kevin's presentation covered developments since 1875, when William
+Crookes studied how high voltage electrical discharges behaved in vacuum
+tubes. Crookes' work led Wilhelm Röntgen in 1895 to discover X-rays.
+
+In 1913, William Coolidge revolutionised this technology with his
+invention of a hot cathode ray tube which operated in a near complete
+vacuum, an improvement on the variable gas pressure in earlier gas
+discharge tubes. A heated tungsten filament boiled off electrons, then a
+high voltage, accelerated the electrons into a dense tungsten target.
+X-rays were produced when the electrons decelerated. Interestingly, only
+1% of the energy creates the X-ray; 99% is heat.
+
+Light travelling through a lens, creates an image, whereas an X-ray is
+electromagnetic radiation. Electromagnetic waves pass through materials
+and create a shadow image on a detector, based on the amount of
+radiation absorbed or blocked.
+
+These early X-ray images were recorded on glass plates coated with
+photographic emulsion. In 1918, film on a nitrate base, replaced glass
+and in 1920 less flammable cellulose acetate film. X-rays were initially
+less easy to read as the image was blurred because of "Scatter
+radiation." Gustav Bucky devised the anti- scatter grid, placed between
+the patient and the image receptor. The tungsten grid allowed the
+absorption of angled, scatter X-rays, while straight path, primary
+X-rays arrived at the detector, so creating sharper images.
+
+X-ray images now, are captured digitally. Flat panel detectors create
+images instantly, either using a scintillator such as caesium iodide, so
+turning x-rays into light, which a photodiode array converts to an
+electrical charge; or the use of amorphous selenium, which converts
+x-rays directly to electrical charge.
+
+In the early 1900s Fluoroscopy, which allowed the doctor to view moving
+internal structures in real time, was achieved with hand held or hood
+like screens. The dangers of excessive radiation were unknown at that
+time and early users and patients suffered burns, tissue damage and
+cancers. Modern, digital systems consider safety, and limit radiation
+dose.
+
+An individual x-ray photon, carries thousands of times more energy than
+a photon of visible light. The tight wavelengths of x-rays create
+massive amounts of energy into a single quantum packet. A single x-ray
+photon has enough energy to rip an electron away from an atom. This
+process of ionization can alter chemical bonds and so damage cellular
+DNA.
+
+X-ray computed tomography- CAT scans were introduced in 1971. The
+process evolved from the work of Bernard George Ziedses des Plantes,
+who, in 1932 wrote a paper on Planigraphy. This was an early form of
+body-section x-ray imaging. The x-ray source and film are moved around
+the plane of interest, blurring structures outside the plane while
+keeping focus on the target plane. This method is used in dentistry.
+
+C.T scans show a detailed cross- sectional slice of an object. The
+research on this, suffered various setbacks through lack of funding or
+less sharp imaging. In 1971 a prototype was used to conduct the first
+clinical brain scan at Morely Hospital in London; then in 1972 a British
+engineer, Godfrey Hounsfield and radiologist Dr James Ambrose introduced
+the EMI head scanner. Low resolution matrix slices could be
+reconstructed using narrow x-ray beams rotated across angles.
+
+Whole body spiral and multidetector CT systems followed in later
+decades. A modern CT scanner, such as, a Canon Acquilion has a 0.24
+second rotation speed realising 320 slices every .24 of a second and
+producing high resolution images. The latest photon counting CT scanner
+measures every photon that lands, giving spatial and spectral
+information on the object examined, and chemical data too. Although such
+scanners are very expensive, they are cost effective as they save
+expense on treatments for undiagnosed conditions.
+
+Fan beam CT scanners are better for soft tissue differentiation, and
+Cone Beam Scanners give higher spatial recognition for bones and teeth.
+Cone beam scanners (CBCT) are also used for radiotherapy.
+
+The density of an object is a factor to consider for X-ray. Magnetic
+Resonance Imaging, uses no radiation. It uses strong magnetic fields and
+radio waves. It can diagnose the presence of a tumour such as a liver
+tumour, because it works by seeking the resonance of water in nuclei. A
+CT scan could not detect tumours which are of the same density as the
+organ being scanned. The MRI scanner is best used for soft tissue
+imaging. X-rays and CT scans for detailed bone structure.
+
+We are living in an age of such rapid progress in technology. It's
+sometimes difficult to comprehend, and we thank Kevin for sharing his
+knowledge with us. We look forward to more talks in the future.
