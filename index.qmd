@@ -14,7 +14,7 @@ Interested in science?
 
 Join us on 4th Monday of each month (see below for a list of dates) at 10am for presentations by researchers, practising scientists and industrialists followed by discussion.
 
-There is a charge of £3 (rising to £4 in 2027 due to increased room costs) at the door to cover costs or an annual payment option of £32 is also available.
+There is a charge of £4 at the door to cover costs or an annual payment option of £32 is also available.
 
 Presentations usually last an hour.
 
@@ -32,11 +32,7 @@ We meet at the Fishbourne Centre in Fishbourne. See the [Find Us](location.qmd) 
 
 ::::
 
-:::{.callout-note title="Future meeting dates"}
-**2026**\
-14^th^ December
-
-**2027**\
+:::{.callout-note title="Meeting dates for 2027"}
 {{< include _2027_dates.md >}}
 :::
 

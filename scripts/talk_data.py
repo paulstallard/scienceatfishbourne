@@ -2,7 +2,7 @@ from datetime import date
 
 from talk import Author, Talk
 
-LAST_MEETING = date(2026, 11, 23)
+LAST_MEETING = date(2026, 12, 14)
 
 # Disable long line errors thrown by overviews, headlines, etc
 # ruff: noqa: E501
