@@ -11,15 +11,14 @@ git fetch
 git pull
 ```
 
-- Edit `index.qmd`
-    - Remove last meeting date from list of next meeting dates
-- Edit `scripts/talk_data.py`
-    - Add category/categories to the talk just given
-    - Add `review_text="Coming soon..."` if not yet available
+- Edit `talks.yaml` (field list at top of file)
+    - Add categories to the talk just given
     - Fill in the next talk if known (placeholder entries already exist)
+    - Add `- date:` entries for the new year's meetings when known
 - Run `make` (talks up to and including today become previous;
+  updates the future dates on the home page;
   makes a placeholder poster for the next talk if it has none)
-    - To prepare in advance: `python scripts/talkpages.py --as-of YYYY-MM-DD`
+    - To prepare in advance: `uv run scripts/talkpages.py --as-of YYYY-MM-DD`
 
 Update remote repo
 
@@ -37,13 +36,12 @@ This will overwrite the placeholder image
 
 ### Add review
 
-- Remove the `review_text="..."` from the Talk in `scripts/talk_data.py`
 - Convert the review to markdown and save it to `reviews/_YYYY-MM.qmd`
 
   eg `pandoc review.docx -t markdown -o reviews/_YYYY-MM.qmd`
 
   For embedded images, use `pandoc --extract-media=DIR ...`, move the images and fix the links in the md
-- Run `python scripts/talkpages.py` (or just `make`)
+- Run `make` (replaces "Coming soon..." with the review)
 
 
 ## Staging a change to happen later (eg while away)

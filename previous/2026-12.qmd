@@ -4,6 +4,7 @@ date: 2026-12-14
 authors:
   - name: Robert Hornby
 author: Robert Hornby
+categories: [space]
 ---
 
 ::: {.img-float}

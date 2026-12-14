@@ -5,7 +5,7 @@ date: 2025-08-18
 authors:
   - name: Dr Paul Stallard
 author: Dr Paul Stallard
-categories: ['TV/media', 'computing']
+categories: [TV/media, computing]
 ---
 
 ::: {.img-float}

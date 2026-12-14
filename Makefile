@@ -1,7 +1,7 @@
 .PHONEY: default check clean veryclean
 
 default:
-	python scripts/talkpages.py
+	uv run -q scripts/talkpages.py
 
 check:
 	quarto render

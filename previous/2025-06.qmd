@@ -1,11 +1,11 @@
 ---
-title: "CANCELLED: A History of the Universe in <<100 Observations"
+title: 'CANCELLED: A History of the Universe in <<100 Observations'
 date: 2025-06-23
 authors:
   - name: Dr Andrew Gow
     affiliation: Research Fellow, Institute of Cosmology and Gravitation, University of Portsmouth
 author: Dr Andrew Gow
-categories: space
+categories: [space]
 ---
 
 Unfortunately Andrew was ill on the day and unable to attend. We will look to reschedule his talk at some point in the future.

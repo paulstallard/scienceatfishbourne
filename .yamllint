@@ -1,0 +1,7 @@
+---
+extends: default
+rules:
+  line-length:
+    # Talk overviews are long paragraphs
+    ignore: |-
+      talks.yaml

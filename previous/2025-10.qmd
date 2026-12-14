@@ -4,7 +4,7 @@ date: 2025-10-27
 authors:
   - name: Tony Nordberg
 author: Tony Nordberg
-categories: ['transport', 'environment']
+categories: [transport, environment]
 ---
 
 ::: {.img-float}

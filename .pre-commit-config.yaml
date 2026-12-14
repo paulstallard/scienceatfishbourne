@@ -24,16 +24,17 @@ repos:
         types:
           - text
         files: \.(md|qmd)$
-  - repo: https://github.com/lyz-code/yamlfix
-    rev: 1.19.1
-    hooks:
-      - id: yamlfix
-        args:
-          - --config-file
-          - .yamlfix.toml
   - repo: https://github.com/adrienverge/yamllint
     rev: v1.38.0
     hooks:
       - id: yamllint
         args:
           - --strict
+  - repo: local
+    hooks:
+      - id: check-talks
+        name: Check talks.yaml
+        entry: uv run -q scripts/talkpages.py --check
+        language: system
+        files: ^talks\.yaml$
+        pass_filenames: false
