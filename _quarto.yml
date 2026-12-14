@@ -1,17 +1,17 @@
+---
 project:
   type: website
   output-dir: _site
-
 website:
   title: Science at Fishbourne
   site-url: https://scienceatfishbourne.org
   open-graph: true
   favicon: /images/microscope.svg
-  google-analytics: "G-5X0PRJMD0B"
+  google-analytics: G-5X0PRJMD0B
   llms-txt: true
   navbar:
     title: false
-    logo: "/images/textlogo.png"
+    logo: /images/textlogo.png
     left:
       - href: next/next.qmd
         text: Next Talk
@@ -22,7 +22,6 @@ website:
       - location.qmd
     right:
       - about.qmd
-
 format:
   html:
     author-title: Speaker(s)
