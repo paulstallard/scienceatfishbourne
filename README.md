@@ -19,6 +19,7 @@ git pull
   updates the future dates on the home page;
   makes a placeholder poster for the next talk if it has none)
     - To prepare in advance: `uv run scripts/talkpages.py --as-of YYYY-MM-DD`
+    - Poster needs PT Sans font, on Debian: `sudo apt install fonts-paratype`
 
 Update remote repo
 

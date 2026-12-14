@@ -17,10 +17,17 @@ if ! hash $cmd 2>/dev/null; then
     exit 1
 fi
 
+font=PT-Sans-Bold
+if ! $cmd -list font | grep -q "Font: ${font}$"; then
+    echo "Font ${font} not installed: cannot generate ${outfile}" >&2
+    echo "(on Debian: sudo apt install fonts-paratype)" >&2
+    exit 1
+fi
+
 text="Science at\nFishbourne\n\nNext talk\n${nextdate}\n\nDetails\ncoming\nsoon!"
 
 echo "Generating placeholder poster ${outfile} for ${nextdate}"
 
-$cmd -background lightblue -fill red  -font PT-Sans-Bold \
+$cmd -background lightblue -fill red  -font ${font} \
           -size 540x780  -pointsize 60  -gravity center \
           label:"${text}"     "${outfile}"
