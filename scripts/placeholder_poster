@@ -1,0 +1,26 @@
+#!/bin/bash
+# Generate a placeholder poster for Science at Fishbourne
+# Usage: placeholder_poster "25 January 2027" posters/2027-01.jpg
+
+if [ $# -ne 2 ]; then
+    echo "Usage: $0 \"25 January 2027\" posters/YYYY-MM.jpg" >&2
+    exit 1
+fi
+
+nextdate=$1
+outfile=$2
+
+cmd=magick
+hash $cmd 2>/dev/null || cmd=convert
+if ! hash $cmd 2>/dev/null; then
+    echo "ImageMagick not found: cannot generate ${outfile}" >&2
+    exit 1
+fi
+
+text="Science at\nFishbourne\n\nNext talk\n${nextdate}\n\nDetails\ncoming\nsoon!"
+
+echo "Generating placeholder poster ${outfile} for ${nextdate}"
+
+$cmd -background lightblue -fill red  -font PT-Sans-Bold \
+          -size 540x780  -pointsize 60  -gravity center \
+          label:"${text}"     "${outfile}"

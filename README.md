@@ -13,17 +13,13 @@ git pull
 
 - Edit `index.qmd`
     - Remove last meeting date from list of next meeting dates
-- Edit `scripts/talkpages.py`
-    - Move the `Talk` in `next_talk` to the end of `previous_talks` array
-    - Add category/categories
+- Edit `scripts/talk_data.py`
+    - Add category/categories to the talk just given
     - Add `review_text="Coming soon..."` if not yet available
-- Create a new entry for `next_talk`
-- If no details available yet:
-    - Make new placeholder image (`placeholder_poster`)
-        - `cp placeholder.jpg posters/YYYY_MM.qmd`
-    - Use `"Details coming soon"` as title
-    - Use `"Speaker TBC"` as author
-- Run `python scripts/talkpages.py` (or just `make`)
+    - Fill in the next talk if known (placeholder entries already exist)
+- Run `make` (talks up to and including today become previous;
+  makes a placeholder poster for the next talk if it has none)
+    - To prepare in advance: `python scripts/talkpages.py --as-of YYYY-MM-DD`
 
 Update remote repo
 
@@ -41,10 +37,10 @@ This will overwrite the placeholder image
 
 ### Add review
 
-- Remove the `review_text="..."` from the Talk object in `talkpages.py`
+- Remove the `review_text="..."` from the Talk in `scripts/talk_data.py`
 - Convert the review to markdown and save it to `reviews/_YYYY-MM.qmd`
 
-  eg `pandoc review.docx -t markdown -o reviews/_YYYY_MM.qmd`
+  eg `pandoc review.docx -t markdown -o reviews/_YYYY-MM.qmd`
 
   For embedded images, use `pandoc --extract-media=DIR ...`, move the images and fix the links in the md
 - Run `python scripts/talkpages.py` (or just `make`)
